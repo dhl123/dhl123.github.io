@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 * I got my PHD from [Department of Computer Science](https://www.cs.rutgers.edu/) at [Rutgers University](https://www.rutgers.edu/) on May 2025, advised by Prof. [Shiqing Ma](https://people.cs.umass.edu/~shiqingma/). 
-* I work on <b>AI for security and Agent/LLm security</b>. I build AI-driven pipelines to automate security workflows
+* I work on <b>AI for security and Agentic AI/LLm security</b>. I build AI-driven pipelines to automate security workflows
 spanning auditing, anomaly detection, and forensics. My current focus is the security of AI agent/LLM systems,
 encompassing policy enforcement (e.g., OPA), MCP gateway controls, automation and continuous
 assessment. I also investigate AI model security, with emphasis on backdoor attacks and interpretability as tools to
