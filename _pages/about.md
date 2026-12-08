@@ -7,19 +7,18 @@ redirect_from:
   - /about/
   - /about.html
 ---
-
-* I got my PHD from [Department of Computer Science](https://www.cs.rutgers.edu/) at [Rutgers University](https://www.rutgers.edu/) on May 2025, advised by Prof. [Shiqing Ma](https://people.cs.umass.edu/~shiqingma/). 
+* I am currently a research scientist at IBM Research. Previously, I was an research intern at IBM Research, and a research intern at Bell Labs. 
 * I work on <b>AI for security and Agentic AI/LLm security</b>. I build AI-driven pipelines to automate security workflows
 spanning auditing, anomaly detection, and forensics. My current focus is the security of AI agent/LLM systems,
 encompassing policy enforcement (e.g., OPA), MCP gateway controls, automation and continuous
 assessment. I also investigate AI model security, with emphasis on backdoor attacks and interpretability as tools to
 diagnose and mitigate unsafe model behaviors.
+* I got my PHD from [Department of Computer Science](https://www.cs.rutgers.edu/) at [Rutgers University](https://www.rutgers.edu/) on May 2025, advised by Prof. [Shiqing Ma](https://people.cs.umass.edu/~shiqingma/). Before my PHD, I earned my B.E. from Central South University in 2020.
 
-* I am currently a research scientist at IBM Research. Previously, I was an research intern at IBM Research, and a research intern at Bell Labs. Before my PHD, I earned my B.E. from Central South University in 2020.
 
 News
 ======
-* [2026-06] Our work [Smith](https://github.com/IBM/smith) is now open source. Check it out for lifecycle management of enforceable policies for AI agents. 
+* [2026-06] Our work [Smith](https://github.com/IBM/smith) is now open source. Check it out for enforceable policy automation for AI native systems. 
 * [2026-06] One paper was accepted by Usenix 2026.
 * [2025-02] I joined IBM Research as a research scientist.
 * [2024-08] One paper was accepted by ACSAC 2024.
